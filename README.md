@@ -2,6 +2,12 @@
 
 A **single-author novel-writing plugin** for DeepSeek Harness: a **subagent concurrency setting** plus a **complete novel-creation preset** (persona). It is tuned for quantized small models — the tool catalog is slimmed and output behavior hardened — so you can run a full-length novel pipeline locally. Requires **dsh >= 0.2.1**.
 
+## Feedback on this fork
+
+PiesP maintains this fork independently with AI assistance. Use
+[GitHub Issues](https://github.com/PiesP/dsh-novel-solo-ko/issues) for bug reports
+and feature requests. This fork does not accept external pull requests or patches.
+
 ## Features
 
 - **GUI setting**: a "Subagent count (1-12)" card on the plugin page (left rail → Plugins), with built-in zh/en i18n.
